@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://prerit-1906.vercel.app/
+
+# Sitemaps
+Sitemap: https://prerit-1906.vercel.app/sitemap.xml
